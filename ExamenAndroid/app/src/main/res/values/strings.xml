@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">ExamenAndroid</string>
+    <string name="campo1">Usuario:</string>
+    <string name="campo2">Contraseña:</string>
+    <string name="campo3">Repetir Con.:</string>
+    <string name="campo4">Email:</string>
+    <string name="Btn1">Iniciar S.</string>
+    <string name="Btn2">Registrarse</string>
+    <string name="Btn3">Final. Registro</string>
+    <string name="mensaje">¡Bienvenido a mi aplicación!</string>
+</resources>

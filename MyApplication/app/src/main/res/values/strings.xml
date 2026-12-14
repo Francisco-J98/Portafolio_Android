@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="Boton">Calcular</string>
+    <string name="txtPantallaSec">Pantalla 2</string>
+    <string name="num1">NUM 1</string>
+    <string name="num2">NUM 2</string>
+</resources>
